@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dang Huu Hieu — AI Automation Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Dang Huu Hieu, AI Automation Engineer building autonomous LLM workflows, intelligent agents, and scalable business integrations."
+  />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dang Huu Hieu — AI Automation Engineer" />
+  <meta
+    property="og:description"
+    content="Designing reliable AI agents, automated workflows, and API integrations that eliminate manual work."
+  />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#eff6ff" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Dang Huu Hieu Home">
+        <span class="brand-mark" aria-hidden="true">DHH</span>
+        <span class="brand-text">Dang Huu Hieu</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#stack" class="nav-link">Tech Stack</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="mobileNav" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#stack" class="mobile-link">Tech Stack</a>
+        <a href="#process" class="mobile-link">Process</a>
+        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for AI Automation Projects
+          </div>
+
+          <h1>
+            Hi, I'm <span class="text-gradient">Dang Huu Hieu</span>.<br />
+            I build intelligent <span class="underline-accent">AI Automation</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            I help teams and founders replace repetitive manual operations with
+            reliable LLM agents, workflow orchestration, and custom API integrations.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">LLM Agents &amp; Workflows</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Core Stack</span>
+              <span class="meta-value">Python · n8n · OpenAI · APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-image-wrap">
+              <!-- Fallback shown automatically if assets/avatar.jpg has not been added yet -->
+              <div class="image-fallback profile-fallback" aria-hidden="true">
+                <div class="fallback-grid"></div>
+                <div class="fallback-monogram">DHH</div>
+                <span class="fallback-hint">Add <code>assets/avatar.jpg</code></span>
+              </div>
+              <img
+                src="assets/avatar.jpg"
+                alt="Portrait of Dang Huu Hieu, AI Automation Engineer"
+                class="profile-image"
+                loading="eager"
+                onerror="this.classList.add('is-missing')"
+              />
+            </div>
+
+            <div class="profile-caption">
+              <div>
+                <p class="profile-name">Dang Huu Hieu</p>
+                <p class="profile-role">AI Automation Engineer</p>
+              </div>
+              <span class="badge-blue">AI · Systems</span>
+            </div>
+          </div>
+
+          <!-- Floating Automation Node Card -->
+          <div class="floating-node" aria-hidden="true">
+            <div class="node-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="node-title">Pipeline Active</p>
+              <p class="node-sub">Trigger → LLM → Action</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Capabilities -->
+    <section class="section section-tinted" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">What I Do</span>
+          <h2>Practical AI automation built for production</h2>
+          <p>
+            Every system is designed around reliability, clear observability, and
+            measurable time saved—not fragile demos.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="12" rx="3" />
+                <path d="M8 20h8M12 16v4M8 10h.01M12 10h.01M16 10h.01" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>AI Agents &amp; RAG Assistants</h3>
+            <p>
+              Custom LLM agents connected to your internal docs, databases, and
+              support channels with structured outputs and guardrails.
+            </p>
+            <ul class="tag-list">
+              <li>Tool Calling</li>
+              <li>Vector Search</li>
+              <li>Structured JSON</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="18" cy="6" r="3" />
+                <circle cx="12" cy="18" r="3" />
+                <path d="M8.5 7.5L11 15.5M15.5 7.5L13 15.5M9 6h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Workflow Orchestration</h3>
+            <p>
+              End-to-end automated pipelines connecting CRM, email, Slack, Notion,
+              and spreadsheets with retries and error alerts.
+            </p>
+            <ul class="tag-list">
+              <li>n8n</li>
+              <li>Make</li>
+              <li>Webhooks</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 9l-3 3 3 3M16 9l3 3-3 3M13.5 7l-3 10" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Custom APIs &amp; Data Pipelines</h3>
+            <p>
+              Lightweight Python services, scheduled extraction jobs, and glue code
+              when off-the-shelf connectors aren't enough.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>REST / GraphQL</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Selected Work</span>
+          <h2>AI Automation Projects</h2>
+          <p>
+            Examples of systems I design and ship. Replace the thumbnails in
+            <code>assets/</code> and customize descriptions with your own case studies.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <div class="image-fallback project-fallback" aria-hidden="true">
+                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-flow">
+                  <span class="mock-node">Inbox</span>
+                  <span class="mock-arrow">→</span>
+                  <span class="mock-node accent">LLM Triage</span>
+                  <span class="mock-arrow">→</span>
+                  <span class="mock-node">CRM</span>
+                </div>
+                <span class="fallback-hint">Add <code>assets/project-1.jpg</code></span>
+              </div>
+              <img
+                src="assets/project-1.jpg"
+                alt="AI Support Triage and Auto-Draft Pipeline screenshot"
+                loading="lazy"
+                onerror="this.classList.add('is-missing')"
+              />
+            </div>
+            <div class="project-body">
+              <span class="project-category">LLM Workflow</span>
+              <h3>AI Support Triage &amp; Draft Assistant</h3>
+              <p>
+                Classifies incoming tickets, retrieves relevant knowledge-base
+                answers via RAG, and drafts accurate replies for agent approval.
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>n8n</li>
+                  <li>OpenAI</li>
+                  <li>Pinecone</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <div class="image-fallback project-fallback" aria-hidden="true">
+                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-flow">
+                  <span class="mock-node">Lead Form</span>
+                  <span class="mock-arrow">→</span>
+                  <span class="mock-node accent">Enrich + Score</span>
+                  <span class="mock-arrow">→</span>
+                  <span class="mock-node">Slack</span>
+                </div>
+                <span class="fallback-hint">Add <code>assets/project-2.jpg</code></span>
+              </div>
+              <img
+                src="assets/project-2.jpg"
+                alt="Automated Lead Enrichment and Scoring Pipeline screenshot"
+                loading="lazy"
+                onerror="this.classList.add('is-missing')"
+              />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Sales Ops Automation</span>
+              <h3>Lead Enrichment &amp; Routing Engine</h3>
+              <p>
+                Captures inbound signups, enriches company data via APIs, scores
+                fit with an LLM, and routes qualified leads to Slack &amp; HubSpot.
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>Python</li>
+                  <li>Make</li>
+                  <li>HubSpot API</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <div class="image-fallback project-fallback" aria-hidden="true">
+                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-flow">
+                  <span class="mock-node">PDF / Invoice</span>
+                  <span class="mock-arrow">→</span>
+                  <span class="mock-node accent">Vision OCR</span>
+                  <span class="mock-arrow">→</span>
+                  <span class="mock-node">Sheets</span>
+                </div>
+                <span class="fallback-hint">Add <code>assets/project-3.jpg</code></span>
+              </div>
+              <img
+                src="assets/project-3.jpg"
+                alt="Document Extraction and Automated Reporting Pipeline screenshot"
+                loading="lazy"
+                onerror="this.classList.add('is-missing')"
+              />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Document AI</span>
+              <h3>Document Extraction &amp; Sync</h3>
+              <p>
+                Extracts structured line items from invoices and PDFs using
+                multimodal models, validates totals, and syncs directly to Notion &amp; Sheets.
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>FastAPI</li>
+                  <li>Multimodal LLM</li>
+                  <li>Webhooks</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section section-tinted" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Toolbox</span>
+          <h2>Technologies I work with</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group reveal">
+            <h3>AI &amp; LLMs</h3>
+            <div class="pill-wrap">
+              <span class="pill">OpenAI / GPT</span>
+              <span class="pill">Google Gemini</span>
+              <span class="pill">Claude</span>
+              <span class="pill">LangGraph / Agents</span>
+              <span class="pill">RAG &amp; Embeddings</span>
+              <span class="pill">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="stack-group reveal">
+            <h3>Automation &amp; Orchestration</h3>
+            <div class="pill-wrap">
+              <span class="pill">n8n</span>
+              <span class="pill">Make (Integromat)</span>
+              <span class="pill">Zapier</span>
+              <span class="pill">Webhooks</span>
+              <span class="pill">Cron &amp; Queues</span>
+            </div>
+          </div>
+
+          <div class="stack-group reveal">
+            <h3>Backend, Data &amp; Cloud</h3>
+            <div class="pill-wrap">
+              <span class="pill">Python</span>
+              <span class="pill">FastAPI</span>
+              <span class="pill">TypeScript / Node.js</span>
+              <span class="pill">PostgreSQL / Supabase</span>
+              <span class="pill">Cloudflare Workers &amp; Pages</span>
+              <span class="pill">Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2>From manual bottleneck to automated system</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Audit &amp; Architecture</h3>
+            <p>
+              Map your existing tools, identify high-leverage manual bottlenecks,
+              and design a clean automation blueprint.
+            </p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Build &amp; Integrate</h3>
+            <p>
+              Implement workflows, AI prompts, and API connectors with structured
+              validation, fallbacks, and clean logging.
+            </p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Test &amp; Handover</h3>
+            <p>
+              Verify edge cases, set up failure notifications, and deliver clear
+              documentation so your team stays in control.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-content">
+            <span class="eyebrow">Get In Touch</span>
+            <h2>Ready to automate your workflow?</h2>
+            <p>
+              Have a repetitive process, an AI agent idea, or an integration you
+              need built? Reach out and let's discuss how we can ship it.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:danghuuhieu.ai@example.com" class="btn btn-primary" id="emailLink">
+                Send an Email
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="copyEmailBtn"
+                data-email="danghuuhieu.ai@example.com"
+              >
+                Copy Email
+              </button>
+            </div>
+            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-links">
+            <p class="contact-links-title">Connect</p>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-row">
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-row">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-row">
+              <span>X / Twitter</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Dang Huu Hieu · AI Automation</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
